@@ -1,0 +1,24 @@
+[
+  {
+    "id": "1767074543230mghs4lzjx",
+    "name": "Apple",
+    "price": 1.5,
+    "quantity": 10,
+    "createdAt": "2025-12-30T06:02:23.297Z"
+  },
+  {
+    "id": "1767074737754bo66rrncm",
+    "name": "rice",
+    "price": 2000,
+    "quantity": 59,
+    "createdAt": "2025-12-30T06:05:37.754Z",
+    "updatedAt": "2025-12-30T06:09:46.412Z"
+  },
+  {
+    "id": "17670747703950b1ybj5zf",
+    "name": "rice",
+    "price": 2000,
+    "quantity": 2,
+    "createdAt": "2025-12-30T06:06:10.395Z"
+  }
+]
